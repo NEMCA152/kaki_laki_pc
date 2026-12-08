@@ -1,0 +1,81 @@
+[SHOP-DBG] Log opened
+[SHOP-DBG] IsAvail(curr=3, cat=1, avail=0, b128=1) -> 0
+[SHOP-DBG] IsAvail(curr=3, cat=10, avail=1, b128=1) -> 0
+[SHOP-DBG] IsAvail(curr=3, cat=10, avail=1, b128=1) -> 0
+[SHOP-DBG] IsAvail(curr=3, cat=10, avail=1, b128=1) -> 0
+[SHOP-DBG] IsAvail(curr=3, cat=10, avail=1, b128=1) -> 0
+[SHOP-DBG] IsAvail(curr=3, cat=10, avail=1, b128=1) -> 0
+[SHOP-DBG] IsAvail(curr=3, cat=10, avail=1, b128=1) -> 0
+[SHOP-DBG] IsAvail(curr=3, cat=1, avail=1, b128=1) -> 1
+[SHOP-DBG] IsAvail(curr=3, cat=1, avail=1, b128=1) -> 1
+[SHOP-DBG] IsAvail(curr=3, cat=1, avail=1, b128=1) -> 1
+[SHOP-DBG] IsAvail(curr=3, cat=1, avail=1, b128=1) -> 1
+[SHOP-DBG] IsAvail(curr=3, cat=1, avail=1, b128=1) -> 1
+[SHOP-DBG] IsAvail(curr=3, cat=1, avail=1, b128=1) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 0
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 0
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 0
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 1
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 1
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 1
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 1
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 1
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 1
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 0
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 0
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 0
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 1
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 1
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 1
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 1
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 1
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 1
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] IsAvail(curr=3, cat=1, avail=0, b128=1) -> 0
+[SHOP-DBG] IsAvail(curr=3, cat=10, avail=0, b128=1) -> 0
+[SHOP-DBG] IsAvail(curr=3, cat=10, avail=0, b128=1) -> 0
+[SHOP-DBG] IsAvail(curr=3, cat=10, avail=0, b128=1) -> 0
+[SHOP-DBG] IsAvail(curr=3, cat=10, avail=0, b128=1) -> 0
+[SHOP-DBG] IsAvail(curr=3, cat=10, avail=0, b128=1) -> 0
+[SHOP-DBG] IsAvail(curr=3, cat=10, avail=0, b128=1) -> 0
+[SHOP-DBG] IsAvail(curr=3, cat=1, avail=0, b128=1) -> 0
+[SHOP-DBG] IsAvail(curr=3, cat=1, avail=0, b128=1) -> 0
+[SHOP-DBG] IsAvail(curr=3, cat=1, avail=0, b128=1) -> 0
+[SHOP-DBG] IsAvail(curr=3, cat=1, avail=0, b128=1) -> 0
+[SHOP-DBG] IsAvail(curr=3, cat=1, avail=0, b128=1) -> 0
+[SHOP-DBG] IsAvail(curr=3, cat=1, avail=0, b128=1) -> 0
+[SHOP-DBG] Buyable2(prop=0x1) -> 0
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 0
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 0
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 0
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 0
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 0
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 0
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 0
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
+[SHOP-DBG] Buyable2(prop=0x1) -> 0
+[SHOP-DBG] Buyable2(prop=0x2D) -> 1
