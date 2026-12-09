@@ -34,7 +34,7 @@
     },
     {
       "path": "bin/MinionRush.exe",
-      "sha256": "1eb10839ba178cbfb223f074c2b5b906f51d75515fa7df9507d060e095708761",
+      "sha256": "f5bc8244308ed687eae3145d2cff49c5f09d351af2a12c3742ca0da23c1a84fc",
       "size": 1616896
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "path": "game/libDespicableMe.so",
-      "sha256": "43dd409f95e9e0bd8cebddf4dfd5759e7c8ef26bb4acccd4588362da157c02cc",
+      "sha256": "82e3eae6b05b302ca0d3ac755d19ef2cfc1979061503759bfb655f9eea4aa016",
       "size": 31538792
     },
     {
