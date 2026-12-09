@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "changelog": "*Added auto-updater to the launcher!",
   "files": [
     {
@@ -34,7 +34,7 @@
     },
     {
       "path": "bin/MinionRush.exe",
-      "sha256": "f5bc8244308ed687eae3145d2cff49c5f09d351af2a12c3742ca0da23c1a84fc",
+      "sha256": "1eb10839ba178cbfb223f074c2b5b906f51d75515fa7df9507d060e095708761",
       "size": 1616896
     },
     {
