@@ -146,7 +146,7 @@
 							"FpsLimit", 
 							30,
 							"must be 20 , 30 or 60 ", 
-							"[20;60]"
+							"[20;240]"
 						],
 						[
 							"FreeRenderJobsOnMemWarning", 
@@ -935,7 +935,7 @@
                 },
                 "GPU_5" : {
                     "GPU_Level" : 5,
-                    "FpsLimit" : 60,
+                    "FpsLimit" : 240,
                     "UseRimLight" : false
                 }
             },
