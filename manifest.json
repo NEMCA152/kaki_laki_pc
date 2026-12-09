@@ -44,8 +44,8 @@
     },
     {
       "path": "bin/MinionRush.exe",
-      "sha256": "54ce8d79c6680809ec50bc30becb5528586ac368ff54571b63c1b2f0efae43a9",
-      "size": 1616896
+      "sha256": "11477fe5a7029cc6a63b4974630cecb2393c9cbc897518dc12278c5f446d4f21",
+      "size": 1617920
     },
     {
       "path": "bin/SDL2.dll",
