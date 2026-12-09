@@ -3,6 +3,11 @@
   "changelog": "*Added auto-updater to the launcher!",
   "files": [
     {
+      "path": "fps_diag.txt",
+      "sha256": "8d984e243de098d1ffe3c7f958c6ea0a15290e975af6c6e7aebe877cfa5a24d9",
+      "size": 32
+    },
+    {
       "path": "run.bat",
       "sha256": "3c49dd3eac7147830def6bf26b7ec0fd671b3327c9d900d70a69005d19288558",
       "size": 48
@@ -33,8 +38,13 @@
       "size": 3488
     },
     {
+      "path": "sleep_diag.txt",
+      "sha256": "c51ca71cace8db1012a57de08d934e0d1a12b5ed7bc1692eb934894b7adb74a5",
+      "size": 50
+    },
+    {
       "path": "bin/MinionRush.exe",
-      "sha256": "f5bc8244308ed687eae3145d2cff49c5f09d351af2a12c3742ca0da23c1a84fc",
+      "sha256": "54ce8d79c6680809ec50bc30becb5528586ac368ff54571b63c1b2f0efae43a9",
       "size": 1616896
     },
     {
@@ -59,7 +69,7 @@
     },
     {
       "path": "game/libDespicableMe.so",
-      "sha256": "82e3eae6b05b302ca0d3ac755d19ef2cfc1979061503759bfb655f9eea4aa016",
+      "sha256": "32897a6efa9db4716a72c7cc8e30818aede0c84447d6435f35c7f57410b8f289",
       "size": 31538792
     },
     {
